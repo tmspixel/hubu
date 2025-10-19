@@ -1,0 +1,10 @@
+CMake Error at E:/Espressif/frameworks/esp-idf-v5.3.1/tools/cmake/component.cmake:251 (message):
+  ERROR: Cannot find component list file.  Please make sure this script is
+  executed from CMake
+
+Call Stack (most recent call first):
+  E:/Espressif/frameworks/esp-idf-v5.3.1/tools/cmake/build.cmake:586 (__component_get_requirements)
+  E:/Espressif/frameworks/esp-idf-v5.3.1/tools/cmake/project.cmake:710 (idf_build_process)
+  CMakeLists.txt:9 (project)
+
+
